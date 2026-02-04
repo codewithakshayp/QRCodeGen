@@ -1,0 +1,71 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background: #B5D4FF;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+     transition: transform 0.45s cubic-bezier(.22,.61,.36,1);
+    border: 1px solid #aac6ff;
+    /* background: #dbe9ff; */
+    background: #000;
+    color: white;
+    border-radius: 10px;
+    width: 400px;
+    padding: 20px;
+    text-align: center;
+}
+#qrInput{
+    display: block;
+    width: 100%;
+    font-size: 16px;
+    padding: 5px 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 10px 0px;
+    outline: none;
+}
+#qrBtn{
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    background: #0ea5a4;
+    padding: 5px;
+    text-transform: capitalize;
+    font-size: 15px;
+    cursor: pointer;
+}
+#qrBtn:hover{
+    background: #0ecfcf;
+        transition: 1s ease-in-out;
+
+}
+
+.qr-box {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 2s;
+}
+.qr-box .show {
+    max-height: 200px; /* QR height se thoda zyada */
+}
+
+#qrImg {
+    display: block;
+    margin: 20px auto 0;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: opacity 1s ease, transform 1s ease;
+} 
+
+#qrImg.show {
+    opacity: 1;
+    transform: scale(1);
+}
